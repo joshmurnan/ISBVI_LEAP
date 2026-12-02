@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """
 nemeth_to_latex.py - convert Nemeth Braille (Unicode braille patterns) to LaTeX.
 
